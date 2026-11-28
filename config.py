@@ -9,3 +9,5 @@ MODEL_WEIGHTS_PATH = BASE_DIR / "data" / "weights" / "best.pt"
 SUMO_CFG_PATH = BASE_DIR / "data" / "sumo" / "cross.sumocfg"
 MODELS_DIR = BASE_DIR / "models"
 LOGS_DIR = BASE_DIR / "data" / "logs"
+
+DB_PATH = BASE_DIR / "data" / "traffic_control.db"

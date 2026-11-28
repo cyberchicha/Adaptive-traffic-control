@@ -13,3 +13,4 @@ data/weights/
 models/
 data/logs/
 data/ai_evaluation_metrics.csv
+data/*.db
